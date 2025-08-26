@@ -1,0 +1,368 @@
+:root {
+  --normal-black: #000;
+  --normal-white: #FFF;
+  --roman-red: #CD0000;
+  --scottish-blue: #0065bd;
+  --eleganBlue: #427ed1;
+  --lighter-blue: #4c8be0;
+  --darker-yellow: #ffaf00;
+  --coral-red: #FF7F50;
+  --emerald-green: #00C957;
+  --slate-blue: #7171C6;
+  --medium-purple: #8968CD;
+  --midnight-blue: #191970;
+  --aqua: #00FFFF;
+  --ruby-red: #e0115f;
+  --scarlet-red: #ff2400;
+  --JavaScript-yellow: #F5D733;
+  --elegantGrey: #3e3e3e;
+  --lightGrey: #4d4d4f;
+  --navy-blue: rgb(0, 22, 51);
+  --lime-green: rgb(166, 207, 66);
+  --midnight-blue: #191970;
+  --forest-green: #228B22;
+  --whole-foods-green: #00674b;
+  --recycling-green: #009900;
+  --pine-green: #01796F;
+  --cognac-brown: #834333;
+  --pine-gold: #dab970;
+  --linen-white: #E9DCC9;
+  --olive-green: #808000;
+  --dark-green: #006400;
+  --pizza-red: #D62828;      /* Tomato sauce */
+  --pizza-yellow: #F7C531;   /* Cheese */
+  --pizza-green: #3A5A40;    /* Olives / herbs */
+  --pizza-beige: #F4E1C1;    /* Crust */
+  --pizza-dark: #2E2E2E;     /* Text / contrast */
+  --charcoal-black: #36454F;
+}
+
+/* DEFAULT CLASSES */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  list-style: none;
+  color: inherit;
+}
+
+li {
+  list-style: none;
+}
+
+body {
+  background-color: var(--charcoal-black);
+  color: var(--normal-white);
+}
+
+body::-webkit-scrollbar {
+  width: 15px;
+}
+
+body::-webkit-scrollbar-track {
+  background: var(--normal-black);
+}
+
+body::-webkit-scrollbar-thumb {
+  background-color: var(--normal-white);
+  border-radius: 2px;
+  border: 2px solid var(--normal-black);
+  transition:0.5s;
+}
+
+body::-webkit-scrollbar-thumb:hover {
+  background: var(--normal-white);
+}
+
+/* ALL PURPOSE CLASSES */
+
+.flex {
+  display: flex;
+}
+
+.justify-space-around {
+  justify-content: space-around;
+}
+
+.align-center {
+  align-items: center;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.hide {
+  display: none;
+}
+
+.blur {
+  filter: blur(8px);
+}
+
+.margin-top-5-em {
+  margin-top: 5em;
+}
+
+.margin-top-10-em {
+  margin-top: 10em;
+}
+
+.margin-bottom-5-em {
+  margin-bottom: 5em;
+}
+
+.margin-bottom-10-em {
+  margin-bottom: 10em;
+}
+
+.big {
+  font-size: 2em;
+}
+
+.overflow-hidden {
+   overflow: hidden;
+}
+
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+
+/* NAVBAR START */
+/* NAVBAR START */
+/* NAVBAR START */
+/* NAVBAR START */
+/* NAVBAR START */
+
+header {
+  height: 100px;
+  width: 100%;
+  position: fixed;
+  top:0;
+  left:0;
+  z-index: 1000;
+  background-color: var(--normal-black);
+  border-bottom: 1px solid var(--normal-white);
+  font-family: "Lato", sans-serif;
+}
+
+/* THIS BECAUSE THE TOTAL HEIGHT OF THE HEADER IS 400px: 100 of NAV and 300 under-nav */
+header nav {
+  width:98%;
+  height:100%;
+  margin: 0 auto;
+  display: flex;
+}
+
+/* FIRST ELMENT IN NAVBAR - LOGO */
+header nav section.logo-container {
+  width:20%;
+  height:100px;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+header nav section.logo-container img {
+  width: 70px;
+  height: 70px;
+  border-radius: 40%;
+}
+
+header nav section.logo-container p {
+  font-size: 1.2em;
+}
+
+/* SECOND ELEMENT IN NAVBAR - MENU */
+header nav ul {
+  width:60%;
+  height:100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+header nav ul li {
+  font-size: 1.5em;
+  padding:0.7em 2.5em;
+  color: var(--normal-white);
+}
+
+header nav ul li:hover {
+  color: var(--charcoal-black);
+  transition: 0.2s;
+}
+
+/* THIRD ELEMENT IN NAVBAR: search and chart */
+header nav section.socialmedia-logos {
+  width:20%;
+  height:100%;
+  display: flex;
+}
+
+header nav section.socialmedia-logos ol {
+  width:100%;
+  height:100%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+header nav section.socialmedia-logos ol li {
+  margin-right: 20px;
+  cursor: pointer;
+}
+
+header nav section.socialmedia-logos ol li:nth-child(1),
+header nav section.socialmedia-logos ol li:nth-child(2),
+header nav section.socialmedia-logos ol li:nth-child(3) {
+  transition:0.5s;
+}
+
+header nav section.socialmedia-logos ol li:nth-child(1):hover,
+header nav section.socialmedia-logos ol li:nth-child(2):hover,
+header nav section.socialmedia-logos ol li:nth-child(3):hover {
+  color: var(--charcoal-black);
+}
+
+header nav section.socialmedia-logos ol li:nth-child(1):hover i,
+header nav section.socialmedia-logos ol li:nth-child(2):hover i,
+header nav section.socialmedia-logos ol li:nth-child(3):hover i {
+  color: var(--charcoal-black);
+}
+
+header nav section.socialmedia-logos ol li:last-child {
+  margin: 0;
+}
+
+header nav section.socialmedia-logos ol li i {
+  font-size: 2em;
+  color:var(--normal-white);
+}
+
+
+/* NAVBAR END */
+/* NAVBAR END */
+/* NAVBAR END */
+/* NAVBAR END */
+/* NAVBAR END */
+
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+
+main {
+  width:100vw;
+  height:calc(100vh - 101px);
+  margin-top: 101px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* TOP */
+main section.jumbotron-top {
+  height: 70%;
+}
+
+main section.jumbotron-top div:first-child {
+  width: 90%;
+  height:100%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+}
+
+main section.jumbotron-top div:first-child h1 {
+  width:60%;
+  font-size: 8em;
+  font-family: "Happy Monkey", system-ui;
+  color: var(--normal-white);
+  letter-spacing: 5px;
+}
+
+main section.jumbotron-top div:first-child h1 span {
+  font-size: 0.1em;
+}
+
+/* MIDDLE */
+main section.jumbotron-middle {
+  height: 10%;
+}
+
+main section.jumbotron-middle div:first-child {
+  width: 90%;
+  height:100%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+}
+
+main section.jumbotron-middle div:first-child h2 {
+  font-size: 3em;
+  font-family: "Edu NSW ACT Cursive", cursive;
+  letter-spacing: 10px;
+  font-weight: normal;
+}
+
+/* BOTTOM */
+main section.jumbotron-bottom {
+  height: 20%;
+}
+
+/* MAKES THIS 90% WIDTH */
+main section.jumbotron-bottom .container {
+  width: 90%;
+  height:100%;
+  margin: 0 auto;
+  display: flex;
+}
+
+main section.jumbotron-bottom .left {
+  width:80%;
+  height: 100%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  height: 80%;
+  margin: auto;
+}
+
+main section.jumbotron-bottom .left p {
+  font-size: 1.5em;
+  letter-spacing: -0.01em;
+  width:95%;
+  font-weight: lighter;
+  font-family: "Lato", sans-serif;
+}
+
+main section.jumbotron-bottom .right {
+  width:20%;
+  height: 100%;
+}
+
+main section.jumbotron-bottom .right {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  border-left: 2px solid white;
+  height: 80%;
+  margin: auto;
+}
+
+main section.jumbotron-bottom .right h3 {
+  text-transform: uppercase;
+  width: 100%;
+  font-size: 1.3em;
+  letter-spacing: 4px;
+  padding-left: 20px;
+  font-family: "Lato", sans-serif;
+}
